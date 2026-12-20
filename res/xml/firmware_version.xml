@@ -21,10 +21,10 @@
     android:title="@string/firmware_version"
     settings:keywords="@string/keywords_android_version">
 
-    <!-- crDroid logo -->
-    <PreferenceScreen
-        android:layout="@layout/crdroid_logo"
-        android:key="crdroid_logo"
+    <!-- AiOS synced banner -->
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="aios_about_banner"
+        android:layout="@layout/aios_about_banner"
         android:selectable="false" />
 
     <!-- Device name -->
@@ -102,14 +102,5 @@
         android:selectable="false"
         settings:enableCopying="true"
         settings:controller="com.android.settings.deviceinfo.firmwareversion.LineageBuildDatePreferenceController"/>
-
-    <!-- Build -->
-    <Preference
-        android:key="os_build_number"
-        android:title="@string/build_number"
-        android:summary="@string/summary_placeholder"
-        android:selectable="false"
-        settings:enableCopying="true"
-        settings:controller="com.android.settings.deviceinfo.firmwareversion.SimpleBuildNumberPreferenceController"/>
 
 </PreferenceScreen>

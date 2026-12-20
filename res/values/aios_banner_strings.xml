@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="aios_banner_picker_title">Choose About banner image</string>
+    <string name="aios_banner_opt_1">AiOS Banner 1 (Default)</string>
+    <string name="aios_banner_opt_2">AiOS Banner 2</string>
+    <string name="aios_banner_opt_3">AiOS Banner 3</string>
+    <string name="aios_banner_opt_custom">Custom image from gallery…</string>
+</resources>

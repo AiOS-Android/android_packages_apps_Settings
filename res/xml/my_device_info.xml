@@ -22,6 +22,12 @@
     android:title="@string/about_settings">
 
     <com.android.settingslib.widget.LayoutPreference
+        android:key="aios_about_banner"
+        android:order="-2"
+        android:layout="@layout/aios_about_banner"
+        android:selectable="false"/>
+
+    <com.android.settingslib.widget.LayoutPreference
         android:key="my_device_info_header"
         android:order="-1"
         android:layout="@layout/settings_entity_header"
@@ -216,14 +222,6 @@
             android:title="@string/fcc_equipment_id"
             android:summary="@string/summary_placeholder"/>
 
-        <!-- Build number -->
-        <Preference
-            android:key="build_number"
-            android:order="53"
-            android:title="@string/build_number"
-            android:summary="@string/summary_placeholder"
-            settings:enableCopying="true"
-            settings:controller="com.android.settings.deviceinfo.BuildNumberPreferenceController"/>
     </PreferenceCategory>
 
 </PreferenceScreen>

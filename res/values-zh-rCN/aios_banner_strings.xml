@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="aios_banner_picker_title">更换关于手机封面图</string>
+    <string name="aios_banner_opt_1">默认封面（about.png）</string>
+    <string name="aios_banner_opt_2">艾OS 封面 2（about2.png）</string>
+    <string name="aios_banner_opt_3">艾OS 封面 3（about3.png）</string>
+    <string name="aios_banner_opt_custom">选择自定义图片…</string>
+</resources>
